@@ -9,15 +9,15 @@
 |US 01.07.01|As an owner, I want to delete a book in my books.|1|low||||
 |US 02.01.01|As an owner or borrower, I want a profile with a unique username and my contact information.|1|low||||
 |US 02.02.01|As an owner or borrower, I want to edit the contact information in my profile.|1|low||||
-|US 02.03.01|As an owner or borrower, I want to retrieve and show the profile of a presented username.|3|||||
-|US 03.01.01|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.|5|||||
-|US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|4|||||
-|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|||||
-|US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|4|||||
-|US 04.03.01|As an owner, I want to be notified of a request.|2|||||
-|US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|||||
-|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|5|||||
-|US 05.02.01|As an owner, I want to decline a request on one of my books.|4|||||
+|US 02.03.01|As an owner or borrower, I want to retrieve and show the profile of a presented username.|3|med||||
+|US 03.01.01|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.|5|med||||
+|US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|4|low||||
+|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low||||
+|US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|4|low||||
+|US 04.03.01|As an owner, I want to be notified of a request.|2|med||||
+|US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|low||||
+|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|5|med||||
+|US 05.02.01|As an owner, I want to decline a request on one of my books.|4|med||||
 |US 05.03.01|As a borrower, I want to be notified of an accepted request.|5|||||
 |US 05.04.01|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|3||||
 |US 06.01.01|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|6|high|||
