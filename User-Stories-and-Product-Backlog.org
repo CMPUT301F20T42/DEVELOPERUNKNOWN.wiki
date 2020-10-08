@@ -4,16 +4,16 @@
 |US 01.02.01|As an owner, I want the book description by scanning it off the book (at least the ISBN)|6|High|so that entering information about my books is as simple as possible.|||
 |US 01.03.01|As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed|3|low|so that I can keep track of my books.|||
 |US 01.04.01|As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers|2|low|so that I can view my inventory.|||
-|US 01.05.01|As an owner, I want to view a list of all my books, filtered by status.|3|med||||
+|US 01.05.01|As an owner, I want to view a list of all my books, filtered by status.|3|med|so that I can better organize my books.|||
 |US 01.06.01|As an owner, I want to view and edit a book description in my books.|1|low|so that I can keep the information updated and accurate.|||
-|US 01.07.01|As an owner, I want to delete a book in my books.|1|low||||
-|US 02.01.01|As an owner or borrower, I want a profile with a unique username and my contact information.|1|low||||
-|US 02.02.01|As an owner or borrower, I want to edit the contact information in my profile.|1|low||||
-|US 02.03.01|As an owner or borrower, I want to retrieve and show the profile of a presented username.|3|med||||
-|US 03.01.01|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.|5|med||||
-|US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|4|low||||
-|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low||||
-|US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|4|low||||
+|US 01.07.01|As an owner, I want to delete a book in my books.|1|low|so that I can ensure the books on the app correctly reflect the books I own.|||
+|US 02.01.01|As an owner or borrower, I want a profile with a unique username and my contact information.|1|low|so that others are able to communicate with me.|||
+|US 02.02.01|As an owner or borrower, I want to edit the contact information in my profile.|1|low|so that I can keep it accurate.|||
+|US 02.03.01|As an owner or borrower, I want to retrieve and show the profile of a presented username.|3|med|so that I can contact others as necessary.|||
+|US 03.01.01|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.|5|med|so that I can find books that match my preferences.|||
+|US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|4|low|so that I can discern the content of each listed book.|||
+|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low|so that I will be notified if and when it becomes available.|||
+|US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|4|low|so that I can keep track of my requests.|||
 |US 04.03.01|As an owner, I want to be notified of a request.|2|med||||
 |US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|low||||
 |US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|5|med||||
