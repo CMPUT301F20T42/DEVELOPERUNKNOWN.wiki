@@ -14,19 +14,19 @@
 |US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|4|low|so that I can discern the content of each listed book.|||
 |US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low|so that I will be notified if and when it becomes available.|||
 |US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|4|low|so that I can keep track of my requests.|||
-|US 04.03.01|As an owner, I want to be notified of a request.|2|med||||
-|US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|low||||
-|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|5|med||||
-|US 05.02.01|As an owner, I want to decline a request on one of my books.|4|med||||
-|US 05.03.01|As a borrower, I want to be notified of an accepted request.|5|med||||
-|US 05.04.01|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|3|low||||
-|US 06.01.01|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|6|high||||
-|US 06.02.01|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|6|high||||
-|US 06.03.01|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. |2|low||||
-|US 07.01.01|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|6|high||||
-|US 07.02.01|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|6|high||||
-|US 08.01.01|As an owner, I want to optionally attach a photograph to a book of mine.|3|high||||
-|US 08,02.01|As an owner, I want to delete any attached photograph for a book of mine.|2|low||||
-|US 08.03.01|As an owner or borrower, I want to view any attached photograph for a book.|5|med||||
-|US 09.01.01|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.|6|high||||
-|US 09.02.01|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|6|high||||
+|US 04.03.01|As an owner, I want to be notified of a request.|2|med|so that I can know that someone want to borrow my books.|||
+|US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|low|so that I can check who want to borrow this book.|||
+|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|5|med|so that I can choose the person I want to lend my books to, and all the other request should be decline since I'm too lazy to decline them by myself.|||
+|US 05.02.01|As an owner, I want to decline a request on one of my books.|4|med|so that I can choose not to lend my books to someone.|||
+|US 05.03.01|As a borrower, I want to be notified of an accepted request.|5|med|so that I can know my requests have been accepted|||
+|US 05.04.01|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|3|low|so that I can check all requests that have been accepted, with description of books and the owner username.|||
+|US 06.01.01|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|6|high|so that I can confirm that I lend my book to aborrower, and make sure this is the right book.|||
+|US 06.02.01|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|6|high|so that I can confirm that I have received a book, and this is the right book.|||
+|US 06.03.01|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. |2|low|so that I can check what books I have borrowed.|||
+|US 07.01.01|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|6|high|so that I can return my borrowed book and make sure this is the right book.|||
+|US 07.02.01|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|6|high|so that I can confim this book has been returned and this is the right book.|||
+|US 08.01.01|As an owner, I want to optionally attach a photograph to a book of mine.|3|high|so that I can show what the book looks like.|||
+|US 08,02.01|As an owner, I want to delete any attached photograph for a book of mine.|2|low|so that I can choose not to show the photograph that I uploaded before.|||
+|US 08.03.01|As an owner or borrower, I want to view any attached photograph for a book.|5|med|so that I can see what the book looks like or check the photograh that I uploaded.|||
+|US 09.01.01|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.|6|high|so that I can tell the borrower where to find mybook.|||
+|US 09.02.01|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|6|high|so that I can go to the geo location to receive the book I borrowed.|||
