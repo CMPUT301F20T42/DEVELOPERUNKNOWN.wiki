@@ -1,0 +1,10 @@
+We hold 2 weekly meeting 
+One with TA every Thursday lab time
+The other is from 5:00-6:00 pm every Friday afternoon
+
+##  Friday, October 2nd
+Duration:5:00 - 6:30 pm
+
+Meeting information: Discussed about product backlog and came up a UML diagram
+
+Participation:Everyone
