@@ -14,6 +14,8 @@ https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/User-Interface-Mockups-a
 
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/projects[Project Progress]
 
+https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Meeting-information[Meeting Info]
+
 
 ## Project Part 3 Deliverables
 
