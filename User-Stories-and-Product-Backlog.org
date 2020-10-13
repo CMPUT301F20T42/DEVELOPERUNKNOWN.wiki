@@ -1,6 +1,6 @@
 
 |Story ID|Description|Story point|Risk level|Rationale|Complete Statues|Main contributer
-|US 01.01.01|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)|1|low|so that I can show others what books are available to borrow.|||
+|US 01.01.01|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)|2|low|so that I can show others what books are available to borrow.|||
 |US 01.02.01|As an owner, I want the book description by scanning it off the book (at least the ISBN)|6|High|so that entering information about my books is as simple as possible.|||
 |US 01.03.01|As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed|3|low|so that I can keep track of my books.|||
 |US 01.04.01|As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers|2|low|so that I can view my inventory.|||
