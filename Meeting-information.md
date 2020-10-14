@@ -12,4 +12,4 @@ Meeting information: Discussed about product backlog
 ## Friday, October 9th
 Duration:5:00 - 7:00 pm
 
-Meeting information: Work together to finish UML for project part2
+Meeting information: Work together to finish UML for project part2,we added another section on Saturday to finish the left part of Interface Mockup
