@@ -5,6 +5,11 @@ The other is from 5:00-6:00 pm every Friday afternoon
 ##  Friday, October 2nd
 Duration:5:00 - 6:30 pm
 
-Meeting information: Discussed about product backlog and came up a UML diagram
+Meeting information: Discussed about product backlog
 
-Participation:Everyone
+
+
+## Friday, October 9th
+Duration:5:00 - 7:00 pm
+
+Meeting information: Work together to finish UML for project part2
