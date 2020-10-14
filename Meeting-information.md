@@ -3,7 +3,7 @@ One with TA every Thursday lab time
 The other is from 5:00-6:00 pm every Friday afternoon
 
 ##  Friday, October 2nd
-Duration:5:00 - 6:30 pm
+Duration:5:00 - 6:00 pm
 
 Meeting information: Discussed about product backlog
 
