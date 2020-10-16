@@ -1,11 +1,14 @@
 # Welcome to the DEVELOPERUNKNOWN wiki!
 
 ## Team Member
- * Alysha Ross
- * Graeme Keates
- * Haoyuan Zhao 
- * Xiding Luo
- * Zepeng Xiao
+ * Alysha Ross        -aaross13
+ * Graeme Keates      -gskeates
+ * Haoyuan Zhao       -AmazeFPig
+ * Xiding Luo         -DecKirin
+ * Zepeng Xiao        -XZPshaw
+
+
+
 
 ## Project Part 2 Deliverables
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/UML-Diagram[UML Diagram]
