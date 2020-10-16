@@ -19,6 +19,7 @@ https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/User-Stories-and-Product
 
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Meeting-information[Meeting Info]
 
+https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Work-Contribution[Group Member Contribution]
 
 ## Project Part 3 Deliverables
 
