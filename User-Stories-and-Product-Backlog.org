@@ -7,9 +7,9 @@
 |US 01.05.01|As an owner, I want to view a list of all my books, filtered by status.|5|med|so that I can better organize my books.| Not complete||
 |US 01.06.01|As an owner, I want to view and edit a book description in my books.|1|low|so that I can keep the information updated and accurate.| Not complete||
 |US 01.07.01|As an owner, I want to delete a book in my books.|2|low|so that I can ensure the books on the app correctly reflect the books I own.| Not complete||
-|US 02.01.01|As an owner or borrower, I want a profile with a unique username and my contact information.|2|low|so that others are able to communicate with me.| Not complete||
-|US 02.02.01|As an owner or borrower, I want to edit the contact information in my profile.|1|low|so that I can keep it accurate.|Not complete||
-|US 02.03.01|As an owner or borrower, I want to retrieve and show the profile of a presented username.|3|med|so that I can contact others as necessary.| Not complete||
+|US 02.01.01|As an owner or borrower, I want a profile with a unique username and my contact information.|2|low|so that others are able to communicate with me.|completed,not reviewed|Zepeng|
+|US 02.02.01|As an owner or borrower, I want to edit the contact information in my profile.|1|low|so that I can keep it accurate.|completed,not reviewed|Zepeng|
+|US 02.03.01|As an owner or borrower, I want to retrieve and show the profile of a presented username.|3|med|so that I can contact others as necessary.| completed,not reviewed|Zepeng|
 |US 03.01.01|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.|5|med|so that I can find books that match my preferences.| Not complete||
 |US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|5|low|so that I can discern the content of each listed book.| Not complete||
 |US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low|so that I will be notified if and when it becomes available.| Not complete||
