@@ -12,7 +12,7 @@
 |US 02.03.01|As an owner or borrower, I want to retrieve and show the profile of a presented username.|3|med|so that I can contact others as necessary.| completed,not reviewed|Zepeng|
 |US 03.01.01|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.|5|med|so that I can find books that match my preferences.| on process||
 |US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|5|low|so that I can discern the content of each listed book.| on process||
-|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low|so that I will be notified if and when it becomes available.| Not complete||
+|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low|so that I will be notified if and when it becomes available.| To do||
 |US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|3|low|so that I can keep track of my requests.| To do||
 |US 04.03.01|As an owner, I want to be notified of a request.|5|high|so that I can know that someone want to borrow my books.| To do||
 |US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|med|so that I can check who want to borrow this book.| To do||
