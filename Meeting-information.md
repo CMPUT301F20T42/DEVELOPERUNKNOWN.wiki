@@ -16,11 +16,36 @@ Meeting information: Work together to finish UML for project part2,we added anot
 
 ## Friday, October 16th
 
-Meeting information: Distributed the initial work for project part3
+Meeting information: 
+1.Discuss User stories that should be finished for Part3
+
+2.Distributed the initial work for project part3
+
 Duration:5:00-6:00
 Detail:
+
+Alysha Ross:* US 01.01.01* US 01.03.01* US 01.04.01
+
+Graeme Keates:* US 01.05.01* US 01.06.01* US 01.07.01
+
+Haoyuan Zhao:* US 08.01.01* US 08.02.01* US 08.03.01
+
+Xiding Luo:* US 03.01.01* US 03.02.01
+
+Zepeng Xiao:* US 02.01.01* US 02.02.01* US 02.03.01
 
 
 ## Friday, October 23th
 
+Meeting information: Update the inner collection structure of firestore ,Check the progress of current distributed work
+
+Duration:5:00-6:00
+Detail: There isn't a big progress because everyone was preparing for the midterm. So this meeting focused on the problems everyone encountered during our implementation. 
+
 ## Friday, October 30th
+Meeting information: Check the progress of previously distributed works. And planed the final work distribution 
+
+Extra meeting: dealing with problem caused by merge.
+
+Duration:5:00-6:00
+Detail:
