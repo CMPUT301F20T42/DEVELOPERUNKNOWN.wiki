@@ -15,7 +15,7 @@
 |US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|3|low|so that I will be notified if and when it becomes available.|Completed|Xiding|
 |US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|3|low|so that I can keep track of my requests.| on process||
 |US 04.03.01|As an owner, I want to be notified of a request.|5|high|so that I can know that someone want to borrow my books.| Completed |Zepeng|
-|US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|med|so that I can check who want to borrow this book.| on process||
+|US 04.04.01|As an owner, I want to view all the requests on one of my books.|5|med|so that I can check who want to borrow this book.| Completed | Graeme |
 |US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|5|med|so that I can choose the person I want to lend my books to, and all the other request should be decline since I'm too lazy to decline them by myself.| On progress|Xiding|
 |US 05.02.01|As an owner, I want to decline a request on one of my books.|3|med|so that I can choose not to lend my books to someone.| Planed||
 |US 05.03.01|As a borrower, I want to be notified of an accepted request.|5|med|so that I can know my requests have been accepted| To do||
