@@ -40,12 +40,25 @@ Zepeng Xiao:* US 02.01.01* US 02.02.01* US 02.03.01
 Meeting information: Update the inner collection structure of firestore ,Check the progress of current distributed work
 
 Duration:5:00-6:00
-Detail: There isn't a big progress because everyone was preparing for the midterm. So this meeting focused on the problems everyone encountered during our implementation. 
+
+Detail: There isn't a big progress because everyone was preparing for the midterm.
+
+ So this meeting focused on the problems everyone encountered during our implementation. 
 
 ## Friday, October 30th
 Meeting information: Check the progress of previously distributed works. And planed the final work distribution 
 
-Extra meeting: dealing with problem caused by merge.
+Extra meeting: dealing with problem caused by merge
 
 Duration:5:00-6:00
-Detail:
+
+Detail: Distribute new coding task 
+Alysha Ross: US 04.02.01
+
+Graeme Keates: US 04.04.01
+
+Haoyuan Zhao: Implement photograph to user
+
+Xiding Luo:* US 04.01.01* 
+
+Zepeng Xiao: US 01.02.01  US 04.03.01
