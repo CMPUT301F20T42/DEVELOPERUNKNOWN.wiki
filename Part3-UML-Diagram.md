@@ -1,1 +1,2 @@
-![](https://user-images.githubusercontent.com/59630005/98308141-a0de4f00-1f84-11eb-9f28-43931892d3a9.png)
+**For the parts that have not been implemented, there will be some simplification in UML structure**
+![](https://user-images.githubusercontent.com/59630005/98406114-a2625280-202a-11eb-90d8-b4432de2eb52.png)
