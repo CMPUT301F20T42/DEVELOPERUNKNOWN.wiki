@@ -30,4 +30,6 @@ https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Meeting-information#frid
 
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/User-Stories-and-Product-Backlog[User Stories and Product Backup]
 
+https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Work-Contribution#project-part-3[Member contribution]
+
 ## Project part 4 Deliverables
