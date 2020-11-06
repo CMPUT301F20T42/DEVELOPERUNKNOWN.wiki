@@ -22,6 +22,6 @@ https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Meeting-information[Grou
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Work-Contribution[Group Member Contribution]
 
 ## Project Part 3 Deliverables
-
+https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Part3-UML-Diagram[Object-Oriented Analysis]
 
 ## Project part 4 Deliverables
