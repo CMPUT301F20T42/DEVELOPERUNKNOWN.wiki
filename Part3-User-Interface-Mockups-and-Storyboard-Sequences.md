@@ -16,5 +16,8 @@
 **Search book/Request book**
 ![](https://user-images.githubusercontent.com/59630005/98383521-d37e5b00-2009-11eb-97b8-02eea0ba2317.png)
 
-**Part3Accept/Decline/Borrowing/Returning        This part includes the functions and user stories we have not finished yet ,so most features are drawn in Lucidchart .And this may be different from actually product in the future** 
+**Part3Accept/Decline/Borrowing/Returning        
+
+This part includes the functions and user stories we have not finished yet ,so most features are drawn in Lucidchart .And this may be different from actually product in the future** 
+
 ![](https://user-images.githubusercontent.com/59630005/98416517-6cc66500-203c-11eb-8e32-8431d7132331.png)
