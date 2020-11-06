@@ -18,23 +18,36 @@
 
 
 ## Project Part 3
+
  ### Graeme Keates
-   *
-   *
+   * Main contributor of Book User stories
+   * Unit Test
+   * Part of intent Test
 
  ### Zepeng Xiao
-   *
-   *
+   * Login/Signup Activity
+   * User story related to User profile
+   * update Interface Mockup 
+   * Scan ISBN 
+   * part of Intent Test and Notification User story
 
  ### Xiding Luo
-   *
-   *
- ### Haoyuan Zhao
-   *
-   *
+   * User story related to Search and part of request
+   * Interface Mockup
+   * Part of Intent Test
+   * Part of UML update
+
  ### Alysha Ross
-   *
-   *
+   * Part of User story related to Book
+   * Writing Javadoc
+
+ ### Haoyuan Zhao
+   * All photograph related to Books
+   * All photograph related to Users
+
+
+
+
 
 
 
