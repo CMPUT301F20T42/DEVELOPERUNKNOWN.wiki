@@ -18,21 +18,25 @@
 
 
 ## Project Part 3
+ ### Graeme Keates
+   *
+   *
+
  ### Zepeng Xiao
    *
    *
- ### Alysha Ross
-   *
-   *
- ### Graeme Keates
+
+ ### Xiding Luo
    *
    *
  ### Haoyuan Zhao
    *
    *
- ### Xiding Luo
+ ### Alysha Ross
    *
    *
+
+
 
 
 
