@@ -7,5 +7,5 @@
 ![](https://user-images.githubusercontent.com/59630005/95946123-22d5c080-0da9-11eb-902a-86f9b5ee633a.png)
 **Search and request an available book:**
 ![](https://user-images.githubusercontent.com/59630005/95943888-37638a00-0da4-11eb-93d6-a309ba6d8097.png)
-**This shows procedure of how to return a book:**
-![](https://user-images.githubusercontent.com/59630005/95945946-cd011880-0da8-11eb-9582-dfe1c5c28a24.png)
+**Part3Accept/Decline/Borrowing/Returning        This part includes the functions and user stories we have not finished yet ,so most features are drawn in Lucidchart .And this may be different from actually product in the future** 
+![](https://user-images.githubusercontent.com/59630005/98416517-6cc66500-203c-11eb-8e32-8431d7132331.png)
