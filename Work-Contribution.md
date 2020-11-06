@@ -27,7 +27,7 @@
  ### Zepeng Xiao
    * Login/Signup Activity
    * User story related to User profile
-   * update Interface Mockup 
+   * part of Interface Mockup and UML update
    * Scan ISBN 
    * part of Intent Test and Notification User story
 
@@ -35,7 +35,7 @@
    * User story related to Search and part of request
    * Interface Mockup
    * Part of Intent Test
-   * Part of UML update
+   * Part of Interface Mockup and UML update
 
  ### Alysha Ross
    * Part of User story related to Book
