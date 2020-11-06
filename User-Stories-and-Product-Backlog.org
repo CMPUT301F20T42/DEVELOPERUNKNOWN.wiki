@@ -1,4 +1,6 @@
 ** Product Backlog
+The belowing records the progress by the deadline of Project Part3
+
 |Story ID|Description|Story point|Risk level|Rationale|Complete Statues|Main contributer
 |US 01.01.01|As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)|2|low|so that I can show others what books are available to borrow.| Completed |Graeme|
 |US 01.02.01|As an owner, I want the book description by scanning it off the book (at least the ISBN)|5|High|so that entering information about my books is as simple as possible.| Completed |Zepeng|
