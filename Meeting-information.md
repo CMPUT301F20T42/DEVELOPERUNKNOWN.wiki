@@ -84,3 +84,25 @@ US 07.01.01
 Alysha and Robert:
 US 09.01.01
 US 09.02.01
+
+## Friday, November 20th
+Meeting information: Determine what is left for part 4, identify any bugs/UI changes etc.
+
+Duration: 5:00-6:00
+
+Levis : 
+US 05.01.01
+US 05.02.01
+US 05.03.01 
+
+Graeme:
+US 06.01.01
+US 07.02.01   
+
+Shawn:
+US 06.02.01
+US 07.01.01
+
+Alysha and Robert:
+US 09.01.01
+US 09.02.01
