@@ -68,7 +68,7 @@ Meeting information: Distribute work for part 4
 
 Duration: 5:00-6:00
 
-Levis : 
+Xiding: 
 US 05.01.01
 US 05.02.01
 US 05.03.01 
@@ -77,7 +77,7 @@ Graeme:
 US 06.01.01
 US 07.02.01   
 
-Shawn:
+Zepeng:
 US 06.02.01
 US 07.01.01
 
@@ -90,19 +90,19 @@ Meeting information: Determine what is left for part 4, identify any bugs/UI cha
 
 Duration: 5:00-6:00
 
-Levis : 
+Xiding: 
 Improve maps
 
 Graeme:
 User test cases, improve view/edit/delete functionality
 
-Shawn:
+Zepeng:
 Add forget password functionality
 
 Alysha:
 Improve UI
 
-Robert:
+Haoyuan:
 Improve picture handling
 
 ## Friday, November 27th
@@ -110,17 +110,22 @@ Meeting information: Identify any last minute changes/documentation to complete.
 
 Duration: 5:00-5:30
 
-Levis : 
+Xiding: 
 Fix various issues with map functionality
 
 Graeme:
 Finish test cases
 
-Shawn:
+Zepeng:
 UML diagram, fill out sprint planning details
 
 Alysha:
 UI, code documentation
 
-Robert:
+Haoyuan:
 User Interface Mockups and Storyboards
+
+
+## Sunday, November 29th
+Meeting information: Discuss and record demo video
+
