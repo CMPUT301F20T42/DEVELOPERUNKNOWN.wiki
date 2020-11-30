@@ -99,7 +99,7 @@ User test cases, improve view/edit/delete functionality
 Shawn:
 Add forget password functionality
 
-Alysha
+Alysha:
 Improve UI
 
 Robert:
