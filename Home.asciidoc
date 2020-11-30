@@ -36,7 +36,7 @@ https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Work-Contribution#projec
 
 [Object-Oriented Analysis]
 
-[User Inferface Mockups and Storyboard Sequences]
+https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Part4-User-Interface-Mockups-and-Storyboard-Sequences[User Inferface Mockups and Storyboard Sequences]
 
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Meeting-information[Meeting Info]
 
