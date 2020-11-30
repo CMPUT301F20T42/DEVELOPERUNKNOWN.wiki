@@ -55,17 +55,22 @@
 
 ## Project Part 4
  ### Zepeng Xiao
-   *
-   *
- ### Alysha Ross
-   *
-   *
- ### Graeme Keates
-   * Test cases
-   * Contributed to/debugged return/borrow functionality
- ### Haoyuan Zhao
-   *
-   *
+   * major part of user stories related to Borrow/Return
+   * UML diagram
+   * Part of Interface Mockup
+   * Half of documentation
  ### Xiding Luo
-   *
-   *
+   * major part of user stories with accept/Location
+   * editing demo video
+ ### Graeme Keates
+   * All Test cases
+   * Contributed to/debugged return/borrow functionality
+   * Construct CI
+   * Construct github Wiki 
+ ### Alysha Ross
+   * UI design and improvement
+   * Half of documentation
+   * part of Interface Mockup
+ ### Haoyuan Zhao
+   * improve functionalities related to photo
+   * part of Interface Mockup
