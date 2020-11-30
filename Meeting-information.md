@@ -91,18 +91,16 @@ Meeting information: Determine what is left for part 4, identify any bugs/UI cha
 Duration: 5:00-6:00
 
 Levis : 
-US 05.01.01
-US 05.02.01
-US 05.03.01 
+Improve maps
 
 Graeme:
-US 06.01.01
-US 07.02.01   
+User test cases, improve view/edit/delete functionality
 
 Shawn:
-US 06.02.01
-US 07.01.01
+Add forget password functionality
 
-Alysha and Robert:
-US 09.01.01
-US 09.02.01
+Alysha
+Improve UI
+
+Robert:
+Improve picture handling
