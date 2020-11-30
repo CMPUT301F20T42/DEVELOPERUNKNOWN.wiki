@@ -65,6 +65,7 @@ Zepeng Xiao: US 01.02.01  US 04.03.01
 
 ## Thursday, November 5th
 Meeting information:discuss submission about project part3,working on UML,Mockup and javadoc
+
 Duration: 20:00-22:00
 
 
@@ -134,5 +135,6 @@ User Interface Mockups and Storyboards
 
 ## Sunday, November 29th
 Meeting information: Discuss and record demo video
+
 Duration:20:00-22:00 pm
 
