@@ -34,11 +34,12 @@ https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Work-Contribution#projec
 
 ## Project Part 4 Deliverables
 
-[Object-Oriented Analysis]
+https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Part4-UML-Diagram[Object-Oriented Analysis]
 
 https://www.youtube.com/watch?v=x4OtJAh38Rk[Demo]
 
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Part4-User-Interface-Mockups-and-Storyboard-Sequences[User Inferface Mockups and Storyboard Sequences]
+
 
 https://github.com/CMPUT301F20T42/DEVELOPERUNKNOWN/wiki/Meeting-information[Meeting Info]
 
