@@ -91,13 +91,13 @@ Meeting information: Determine what is left for part 4, identify any bugs/UI cha
 Duration: 5:00-6:00
 
 Xiding: 
-Improve maps
+Improve maps/location
 
 Graeme:
 User test cases, improve view/edit/delete functionality
 
 Zepeng:
-Add forget password functionality
+Add log out functionality, add View Book function to requestList and requestHistory
 
 Alysha:
 Improve UI
