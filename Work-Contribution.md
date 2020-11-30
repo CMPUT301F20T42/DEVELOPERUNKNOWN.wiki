@@ -61,8 +61,8 @@
    *
    *
  ### Graeme Keates
-   *
-   *
+   * Test cases
+   * Contributed to/debugged return/borrow functionality
  ### Haoyuan Zhao
    *
    *
